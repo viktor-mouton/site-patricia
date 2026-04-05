@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Celestial Arbor – Palette Lumineuse ── */
+  --color-background:                 #f6fafe;
+  --color-surface:                    #f6fafe;
+  --color-surface-dim:                #edf1f5;
+  --color-surface-bright:             #ffffff;
+  --color-surface-container-lowest:   #ffffff;
+  --color-surface-container-low:      #f0f4f8;
+  --color-surface-container:          #eaeef2;
+  --color-surface-container-high:     #e4e8ec;
+  --color-surface-container-highest:  #dde1e5;
+  --color-surface-variant:            #dde1e5;
+  --color-surface-tint:               #376757;
+
+  --color-primary:                    #376757;
+  --color-primary-container:          #baedd9;
+  --color-primary-fixed:              #baedd9;
+  --color-primary-fixed-dim:          #99d4be;
+  --color-on-primary:                 #ffffff;
+  --color-on-primary-container:       #002117;
+
+  --color-secondary:                  #4d6c5a;
+  --color-secondary-container:        #c6e8d3;
+  --color-secondary-fixed:            #c6e8d3;
+  --color-on-secondary:               #ffffff;
+  --color-on-secondary-container:     #082019;
+
+  --color-tertiary:                   #5b4300;
+  --color-tertiary-container:         #ffdea5;
+  --color-tertiary-fixed:             #ffdea5;
+  --color-on-tertiary:                #ffffff;
+  --color-on-tertiary-container:      #1c1200;
+
+  --color-on-background:              #171c1f;
+  --color-on-surface:                 #171c1f;
+  --color-on-surface-variant:         #454652;
+  --color-outline:                    #76767f;
+  --color-outline-variant:            #c4c6d0;
+
+  --color-inverse-surface:            #2d3137;
+  --color-inverse-on-surface:         #eaeef2;
+
+  --color-error:                      #ba1a1a;
+  --color-error-container:            #ffdad6;
+  --color-on-error:                   #ffffff;
+  --color-on-error-container:         #410002;
+
+  /* ── Typographie ── */
+  --font-headline: "Noto Serif", Georgia, serif;
+  --font-body:     "Manrope", system-ui, sans-serif;
+  --font-label:    "Manrope", system-ui, sans-serif;
+}
+
+/* ── Base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+
+body {
+  background-color: #f6fafe;
+  color: #171c1f;
+  font-family: "Manrope", system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+#root { width: 100%; }
+
+h1, h2, h3, h4, .serif { font-family: "Noto Serif", Georgia, serif; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #f6fafe; }
+::-webkit-scrollbar-thumb { background: #376757; border-radius: 9999px; opacity: 0.5; }
+
+/* ── Selection ── */
+::selection { background: rgba(55,103,87,0.18); color: #171c1f; }
+
+/* ── Animations ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33%       { transform: translateY(-14px) rotate(0.8deg); }
+  66%       { transform: translateY(-6px) rotate(-0.8deg); }
+}
+
+@keyframes shimmer-text {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes pulse-teal {
+  0%, 100% { box-shadow: 0 0 20px rgba(55,103,87,0.2); }
+  50%       { box-shadow: 0 0 50px rgba(55,103,87,0.45), 0 0 100px rgba(55,103,87,0.15); }
+}
+
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.animate-float       { animation: float 7s ease-in-out infinite; }
+.animate-float-slow  { animation: float 10s ease-in-out infinite 1.5s; }
+.animate-pulse-teal  { animation: pulse-teal 3s ease-in-out infinite; }
+.animate-reveal-up   { animation: reveal-up 0.9s cubic-bezier(0.22,1,0.36,1) both; }
+.animate-scale-in    { animation: scale-in 0.8s cubic-bezier(0.22,1,0.36,1) both; }
+
+/* ── Glassmorphism ── */
+.glass {
+  background: rgba(246, 250, 254, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* ── Hero background ── */
+.hero-bg {
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 40%, rgba(55,103,87,0.08) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 85% 20%, rgba(186,237,217,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 70% at 60% 90%, rgba(255,222,165,0.1) 0%, transparent 50%),
+    #f6fafe;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #376757 0%, #4d6c5a 40%, #5b4300 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer-text 6s linear infinite;
+}
+
+.gradient-btn {
+  background: linear-gradient(135deg, #376757 0%, #2d5247 100%);
+  color: #ffffff;
+}
+
+/* ── Ghost border ── */
+.ghost-border { border: 1px solid rgba(118,118,127,0.2); }
+
+/* ── Ambient card shadow ── */
+.shadow-ambient { box-shadow: 0 0 40px rgba(55,103,87,0.08); }
+
+/* ── Section transitions ── */
+.section-fade-edge {
+  mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+
+/* ── Noise overlay ── */
+.noise-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.018;
+  pointer-events: none;
+  z-index: 1;
+  border-radius: inherit;
+}
