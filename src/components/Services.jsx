@@ -1,6 +1,6 @@
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
-const GALAXY_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuD4PPge1mbbAtq8-taQ4L-y5wc_rW1g2Rzke0rMOi4I73tYDHxOrnwQ_KHBmIm4TdgOI41apge5Js2qiBgmD_khmBozsFJ4Rg2xp-GwxAEQN7ZjE1hykifdORDsMwYp8gm5q0Zw1vGUBPjLLQ5RjB2ICDqbiqJj4V7gK2_mxKgOOEbM_fWhOwrzSs5VM0xunuewa-MnPJ-0NxU-ED2Xd3ti6in5L8fl_VXM67V0l51Uu8cpcka7ipbwj5X6q7CGs9oYFrtdYc3efDEU'
+const GALAXY_IMG = '/galaxy.png'
 
 const services = [
   {
@@ -86,7 +86,7 @@ function ServiceCard({ s, index }) {
           aria-hidden="true"
           style={{
             position: 'absolute', inset: 0, width: '100%', height: '100%',
-            objectFit: 'cover', opacity: 0.06, mixBlendMode: 'multiply',
+            objectFit: 'cover', opacity: 0.3,
           }}
         />
       )}

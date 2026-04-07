@@ -1,9 +1,9 @@
 import { useEffect, useRef } from 'react'
 import { motion } from 'framer-motion'
 
-const PATRICIA_IMG = 'https://lh3.googleusercontent.com/aida/ADBb0uh8J7LZXKx1aTtfUlJXsmJQHLkWDjuEbhffXe9i-PWm0w4KJZXZUYFiG9GMbyKPu5SN8GsFYMXbWDcrxtnWS3Bai-DLp1tooX0TpDhMVgWt-Sx3kDB_-AsYJsDp_h3NMLerjDkh9iIMgDs7GkIrY13btIQx3fdacMY2l2uk-kfHH8wrgxjfojxVw83H5EENU83QDkoh_m188HLKqcHbu52ip790bzaB7ErIvMSeIvB5qZQ2QaajGir_NXU4X_ZNWX6Mg5ReyG-KWOQ'
+const PATRICIA_IMG = '/patricia.png'
 
-const NEBULA_IMG = 'https://lh3.googleusercontent.com/aida-public/AB6AXuA_s3JjGg2WeqbrO2PqDx4Btv3MMa7nBOAS9vCqN5iMd4fWXaSYpnIzsMnRger6GrpoIHRrp4wDXKtwoSW3LkUX_1c3JPQi_MSaZbYlO2C5ro6ZSGN2Yrh6Tr2tAg6h7RP-qbBDAN55MTLF59H6DAZDLmD0c2rKQniiTKD3s06pKtI5LwNBLQDvzoOE3vvMRyMb3c11R1sZLwKsr6e8dWe0evAubeD9iHWorgiSqmXUvcuiWhIBqWd-Fk5F6APg7ml65ACY5SE7dA6B'
+const NEBULA_IMG = '/nebula.png'
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 48 },
@@ -49,7 +49,7 @@ export default function Hero() {
             width: '100%', height: '110%', objectFit: 'cover',
             transform: 'scale(1.1)',
             transition: 'transform 0.1s linear',
-            opacity: 0.1,
+            opacity: 0.12,
           }}
         />
         {/* Fondu vers le fond clair */}

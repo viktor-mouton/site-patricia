@@ -2,7 +2,7 @@ import { useRef } from 'react'
 import { motion } from 'framer-motion'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
-const PATRICIA_IMG = 'https://lh3.googleusercontent.com/aida/ADBb0uh8J7LZXKx1aTtfUlJXsmJQHLkWDjuEbhffXe9i-PWm0w4KJZXZUYFiG9GMbyKPu5SN8GsFYMXbWDcrxtnWS3Bai-DLp1tooX0TpDhMVgWt-Sx3kDB_-AsYJsDp_h3NMLerjDkh9iIMgDs7GkIrY13btIQx3fdacMY2l2uk-kfHH8wrgxjfojxVw83H5EENU83QDkoh_m188HLKqcHbu52ip790bzaB7ErIvMSeIvB5qZQ2QaajGir_NXU4X_ZNWX6Mg5ReyG-KWOQ'
+const PATRICIA_IMG = '/patricia.png'
 
 export default function About() {
   const imgRef = useScrollReveal({ delay: 0, y: 50, scale: 0.95 })
