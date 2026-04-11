@@ -1,3 +1,4 @@
+import { motion } from 'framer-motion'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const PATRICIA_IMG = '/patricia.png'
